@@ -1,0 +1,9 @@
+.mypara::first-letter {
+  font-size: 200%;
+  font-weight: bold;
+  color: #b64c0f;}
+#s{momo-signature-regular 
+  font-family: "Momo Signature", cursive;
+  font-weight: 400;
+  font-style: normal;
+}
